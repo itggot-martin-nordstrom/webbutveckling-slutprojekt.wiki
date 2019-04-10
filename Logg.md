@@ -1,3 +1,13 @@
+## 10 april, 2019
+### Vad gjorde jag idag?
+* Lärde mig om helpers
+* Skapade en funktion som tog id av pokemon och gjorde om den till de tresiffriga som jag vill ha
+* Implementerade siffror och namnen på pokémon på de sidorna som jag ville ha dem på.
+### Vad gick mindre bra och hur löste jag det?
+* Jag hade lite svårt att komma igång och komma ihåg allt som jag hade arbetat med sist. Därför läste jag på om sinatra och testade mig fram med olika värden i min .erb .
+### Vad ska jag göra nästa gång?
+* Fortsätta bygga ut hemsidan och kunna ha tillgång till all data som jag behöver för att sedan kunna lägga på CSS. Om jag hinner, byta till SCSS/SASS och från HTML.erb till .slim .
+
 ## 4 april, 2019
 ### Vad gjorde jag idag?
 * Blev introducerad till slutprojektet.
