@@ -1,3 +1,17 @@
+## 11 april, 2019
+### Vad gjorde jag idag?
+* Gjorde om från origin_pokemon i min databas till line_starter och kompletterade den med pre_evolution.
+* Lagt till en ny selektor @pokeline för att lättare kunna hitta det jag letade efter.
+* Lagt till bakgrundsfärger i min databas för att lära mig och testa hur det funkar och om det går att använda.
+* Läst på om JS smooth-scroll.
+* Jag försökte hitta ett sätt att utarbeta min sida på så att jag kan ha alla animationer och övergångar som jag vill kunna ha på sidan.
+### Vad gick mindre bra och hur löste jag det?
+* När jag skapade min nya selektor dök den inte upp. För att lösa detta använde jag mig av p för att hitta den i konsolen. 
+* När den i sin tur gav felaktig data behövde jag läsa på om index och börja från början för att hitta exakt det jag letade efter.
+### Vad ska jag göra nästa gång?
+* Bygga upp min sida med partials så att jag kan bygga upp allt på en sida för att kunna ha animationerna jag vill ha.
+* Komma på alla parametrar jag ska använda och lägga in dem i min databas.
+
 ## 10 april, 2019
 ### Vad gjorde jag idag?
 * Lärde mig om helpers
