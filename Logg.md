@@ -1,3 +1,16 @@
+## 25 april, 2019
+### Vad gjorde jag idag?
+* Bytte från .erb till .slim och fixade så att ingenting förändrades
+* Lärde mig lite mer om webbserverprogrammering
+* Byggde ut pokemon-sidan med sections efter att jag skapade nya kolumner i min databas
+* Förberedde för att byta till SCSS eller SASS
+### Vad gick mindre bra och hur löste jag det?
+* Jag har fortfarande inte löst min JS, men jag kommer nog istället använda piltangenterna eller knappar på hemsidan istället.
+* Jag har bestämt mig för att inte bygga upp sidan i partials på min sida. Det viktigaste med det här projektet är användningen av databaser.
+### Vad ska jag göra nästa gång?
+* Fylla ut min databas
+* Starta styla min sida
+
 ## 11 april, 2019
 ### Vad gjorde jag idag?
 * Gjorde om från origin_pokemon i min databas till line_starter och kompletterade den med pre_evolution.
