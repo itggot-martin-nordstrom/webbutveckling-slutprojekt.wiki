@@ -1,3 +1,14 @@
+## 26 april, 2019
+### Vad gjorde jag idag?
+* Skrev ruby-kod som hämtade värden ur min databas och satte in dem på min hemsida. Fyllde ut min databas där det behövdes och satte in testvärden för en Pokémon
+* Började styla min hemsida lite lätt. Byggde upp ett SCSS-nätverk och byggde ut två separata SCSS-filer för sidorna index och pokemon, samt en main.scss. På den satte jag upp en --watch som kompilerade och genererade CSS-kod i en fil i public-mappen. De olika filerna består främst av variabler som sedan anropas och sätts in i main.scss då det finns liknande data på de båda sidorna, men storlekar och ordning kan skifta.
+### Vad gick mindre bra och hur löste jag det?
+* Jag har inte fyllt ut min databas än men det kommer att göras sist då det är viktigare att all information syns och stylingen är rätt. Stylingen kan vara lite svår att genomföra just eftersom innehållet på de båda sidorna inte varierar så mycket. Därför skapade jag variabler för de båda sidorna och skriver över eller delar upp värdena på de båda sidorna där de skiftar. Se ovan. Jag har en ungefärlig utgångspunkt i en Adobe XD-prototyp som jag har skapat vilket underlättar till stor del. 
+* Bakgrundsfärgerna kändes för intensiva, men var skrivna i hexadecimaler så att rgba() inte var en lösning i min CSS. Istället för att ändra värdena i databasen till ljusare eller blekare toner (vilket jag inte orkade just då) skapade jag ett ::before-element och satte färgen på den med en opacity på 0.2 för att få den att smälta in med bakgrunden.
+### Vad ska jag göra nästa gång?
+* Fortsätta styla min sida så att den ser bra ut med standardtext.
+* Om jag hinner, bygga ut stylingen till tablet och desktop också.
+
 ## 25 april, 2019
 ### Vad gjorde jag idag?
 * Bytte från .erb till .slim och fixade så att ingenting förändrades
