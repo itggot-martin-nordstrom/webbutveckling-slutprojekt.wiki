@@ -1,3 +1,16 @@
+## 30 april, 2019
+### Vad gjorde jag idag?
+* Jag har stylat knappar på min hemsida utifrån variablerna jag har skapat. Endast för mobil för tillfället.
+* Justerat vissa storlekar från senaste gången jag jobbade.
+* Lagt till ikoner från Googles Material Icons i artiklar och i knappar och fixat stylingen för dem.
+* Lagt till en to_top-knapp på pokemon-sidan och fixat JS som tar dig till toppen av sidan.
+### Vad gick mindre bra och hur löste jag det?
+* Jag ville använda mig av position: sticky för min section--header på pokemon-sidan men den funkade inte. Problemet var att texten tog upp hela rutan i mitt grid. För att lösa det satte jag min h2 i en div för att den skulle ta hela höjden så att h2 kunde utgå ifrån en förälder.
+### Vad ska jag göra nästa gång?
+* Lägga till alla JS-funktioner som jag tänkte använda mig av på sidan.
+* Eventuellt börja styla för större enheter.
+* Eventuellt skapaa en snabb-navigation på index-sidan.
+
 ## 26 april, 2019
 ### Vad gjorde jag idag?
 * Skrev ruby-kod som hämtade värden ur min databas och satte in dem på min hemsida. Fyllde ut min databas där det behövdes och satte in testvärden för en Pokémon
