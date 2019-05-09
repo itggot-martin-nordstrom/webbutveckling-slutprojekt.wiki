@@ -1,3 +1,23 @@
+## 9 april, 2019
+### Vad gjorde jag idag?
+* Stilade om väldigt enkelt till större sidor.
+### Vad gick mindre bra och hur löste jag det?
+* Jag fick inte så mycket annat gjort utöver det.
+* Min navigation på index-sidan fungerar fortfarande inte
+### Vad ska jag göra nästa gång?
+* Stila om fler saker på sidorna för större enheter.
+* Fylla min databas med färger, namn, beskrivningar, o.s.v
+
+## 8 april, 2019
+### Vad gjorde jag idag?
+* Färdigställde pokemon-sidan genom att lägga in statistik i min databas, anropa värdena likt jag gjort med bakgrunder för att få bredderna att variera med värdet.  
+### Vad gick mindre bra och hur löste jag det?
+* Det tog ett tag att hitta ett bra sätt att få bredderna att variera. Till slut blev det #{stat / 1.2}" för att det maximala värdet på stapeln skulle vara  120. stat[i].style.width = stat[i].attributes.stat.value +'%' plockar värdet och gör om det till procent som i sin tur sätts till linjens bredd. Jag hittade idén online men den gjorde det jag tänkte mig ändå.
+* Jag försökte göra en snabbnavigation på index-sidan men min JS fungerade inte som jag hade tänkt och ligger därför på is för tillfället.
+### Vad ska jag göra nästa gång?
+* Förhoppningsvis stila om sidorna för större enheter.
+* Fylla min databas med färger, namn, beskrivningar, o.s.v
+
 ## 30 april, 2019
 ### Vad gjorde jag idag?
 * Jag har stylat knappar på min hemsida utifrån variablerna jag har skapat. Endast för mobil för tillfället.
