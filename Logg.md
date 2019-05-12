@@ -1,4 +1,22 @@
-## 9 april, 2019
+## Utvärdering
+###Vad är jag extra nöjd med?
+* Jag är stolt över att ha lärt mig att göra en databas, bygga upp den, hämta data från den och få en komplett sida av det.
+* Jag är stolt över min SCSS då den funkar precis som jag tänkt mig och har några lösningar som jag tycker är väldigt smarta. Indelningen, article-bakgrunden, variablerna mellan de båda sidorna och att hämta variabler för att använda dem i min styling; allt med min SCSS känns väldigt bra.
+### Om jag hade haft mer tid, vad hade jag gjort mer/annorlunda?
+* Jag hade försökt använda mig av partials, för att man inte ska behöva läsa in alla 151 bilder på en gång. Det tar alltför lång tid att ladda sidan för tillfället så det hade varit ett sätt att optimera. 
+* Databasen är inte fylld med relevant data, så om jag hade haft mer tid och ork skulle jag fylla den för att göra en komplett pokedex. 
+* Små grejer som att inte ha "X line" på pokemon som inte har utvecklingar eller som hör ihop på andra sätt än bara utvecklingar. Att göra undantag där det behövs helt enkelt.
+* Ha en snabbnavigation på index-sidan för annars tar det ett år att gå igenom.
+
+## 12 maj, 2019
+### Vad gjorde jag idag?
+* Laddade ner alla bilder för sidan.
+* Färdigställde databasen med färger, namn och line. Index-sidan är därmed färdigställd förutom pokemon_intro. Den sattes till en lorem-text.
+* Jag har spelat in en uppvisning av sidan och skrivit kommentarer till den.
+### Vad gick mindre bra och hur löste jag det?
+* Jag hade varken tid eller ork att färdigställa databasen helt, d.v.s sätta in all information, ännu mindre korrekt information.
+
+## 9 maj, 2019
 ### Vad gjorde jag idag?
 * Stilade om väldigt enkelt till större sidor.
 ### Vad gick mindre bra och hur löste jag det?
@@ -8,7 +26,7 @@
 * Stila om fler saker på sidorna för större enheter.
 * Fylla min databas med färger, namn, beskrivningar, o.s.v
 
-## 8 april, 2019
+## 8 maj, 2019
 ### Vad gjorde jag idag?
 * Färdigställde pokemon-sidan genom att lägga in statistik i min databas, anropa värdena likt jag gjort med bakgrunder för att få bredderna att variera med värdet.  
 ### Vad gick mindre bra och hur löste jag det?
